@@ -16,6 +16,12 @@ Garde à l'esprit que ce que tu vas apprendre ici n'est pas propre à Python, et
 - ✅ Gérer le passage des arguments
 - ✅ Contrôler ce que retourne une fonction
 
+## Pré-requis
+
+Avoir validé la ressource suivante :
+
+[Voir la ressource "3.1 Python - Function Introduction"](https://simplonco.github.io/data-3-1-python-function-introduction/)
+
 ## Utiliser une fonction
 
 Dans ton travail, tu peux avoir besoin de la même fonctionnalité de manière répétée. Comme connaître le total de différents montants. Tu découvriras que tu en auras besoin plus souvent que tu ne le penses.
