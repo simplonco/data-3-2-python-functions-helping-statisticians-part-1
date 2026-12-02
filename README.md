@@ -190,40 +190,28 @@ Lorsqu'une fonction attend plusieurs arguments, c'est **l'ordre** qui importe.
 
 ```python
 substraction(12 , 7)
-```
-
-```shell
->>> 5
+# 5
 ```
 
 Tu peux préciser les noms des arguments, si tu préfères :
 
 ```python
 substraction(nb = 12 , nb_to_substract = 7)
-```
-
-```shell
->>> 5
+# 5
 ```
 
 On obtient le même résultat si on change l'ordre et si on précise le nom des arguments :
 
 ```python
 substraction(nb_to_substract = 7 , nb = 12 )
-```
-
-```shell
->>> 5
+# 5
 ```
 
 Mais bien sûr, le résultat est différent si nous changeons l'ordre sans les noms des arguments :
 
 ```python
 substraction(7 , 12)
-```
-
-```shell
->>> -5
+# -5
 ```
 
 ### Valeurs de retour
@@ -266,11 +254,8 @@ Avec la syntaxe correcte :
 def substraction(nb, nb_to_substract):
   return (nb - nb_to_substract)
 
-substraction(10 , 3) + 2
-```
-
-```shell
->>> 9
+print(substraction(10 , 3) + 2)
+# 9
 ```
 
 N'oublie jamais qu'à partir du moment où l'interpréteur rencontre l'instruction `return` celle-ci **s'arrêtera là** et sortira de la fonction. Si jamais tu as du code écrit après un `return`, il ne sera jamais lu. Normalement, ton IDE devrait t'avertir de ce genre d'incohérence. Une erreur courante est de placer un `return` au milieu d'une boucle. Évidemment, dès la première itération (premier tour), l'interpréteur quitte la boucle et la boucle n'est jamais terminée.
